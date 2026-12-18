@@ -3,7 +3,7 @@
 
 <p align="left"> <a href="https://twitter.com/exemplary832" target="blank"><img src="https://img.shields.io/twitter/follow/exemplary832?logo=twitter&style=for-the-badge" alt="exemplary832" /></a> </p>
 
-- 👯 I’m looking to collaborate on **climate justice and social-impact analysis**
+- 👯 I’m looking to collaborate on **health equity and social-impact analysis**
 
 - 💬 Ask me about **books and fiction**
 
