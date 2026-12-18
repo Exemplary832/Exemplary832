@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Mutiyat Raheem</h1>
-<h3 align="center">A detail-oriented business intelligence and social impact analyst</h3>
+<h3 align="center">A detail-oriented public health and equity analyst</h3>
 
 <p align="left"> <a href="https://twitter.com/exemplary832" target="blank"><img src="https://img.shields.io/twitter/follow/exemplary832?logo=twitter&style=for-the-badge" alt="exemplary832" /></a> </p>
 
